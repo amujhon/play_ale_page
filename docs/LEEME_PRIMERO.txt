@@ -1,0 +1,242 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║            🎮 PLANTILLA DE SITIO WEB PARA STREAMER 🎮                       ║
+║                                                                              ║
+║                          ¡BIENVENIDA ALE! 💜                                ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📋 ¿QUÉ ES ESTO?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Este es tu nuevo sitio web personalizado para streamer, con diseño moderno,
+responsive y completamente parametrizable. Todo está listo para que solo
+cambies tu información personal y ¡publiques tu sitio!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✨ CARACTERÍSTICAS PRINCIPALES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Diseño con tonos rosados personalizables
+✅ Secciones para: Redes sociales, Juegos, Horarios, Eventos, Sobre ti, Galería
+✅ Sistema inteligente de eventos (muestra solo eventos futuros)
+✅ Responsive (se ve perfecto en móvil, tablet y PC)
+✅ Totalmente parametrizable (cambias texto, ¡listo!)
+✅ Animaciones suaves y modernas
+✅ Sin necesidad de programar
+✅ 100% GRATIS
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 INICIO RÁPIDO (5 MINUTOS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Abre: QUICK_START.md
+   └─→ Sigue los 5 cambios obligatorios
+
+2. Edita: script.js
+   └─→ Cambia tu nombre, links y eventos
+
+3. Agrega: assets/profile.jpg
+   └─→ Tu foto de perfil
+
+4. Prueba: Abre index.html en tu navegador
+   └─→ ¡Deberías ver tu sitio funcionando!
+
+5. Publica: Sube a GitHub Pages o Netlify
+   └─→ Tu sitio estará en línea
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📁 ARCHIVOS IMPORTANTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PARA EMPEZAR:                                                               │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ ⚡ QUICK_START.md          → LEE ESTO PRIMERO (5 minutos)                  │
+│ 📋 CONFIG_GUIDE.md         → Guía de configuración detallada               │
+│ 📖 README.md               → Documentación completa del proyecto            │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ARCHIVOS DEL SITIO (Estos son los que editarás):                           │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 📄 index.html              → Página principal (estructura HTML)            │
+│ 🎨 styles.css              → Colores y diseño visual                       │
+│ ⚙️ script.js               → ⭐ TU INFORMACIÓN AQUÍ ⭐                     │
+│ 📂 assets/                 → Carpeta para tus imágenes                     │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ AYUDA ADICIONAL:                                                            │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ 📊 ESTRUCTURA.md           → Cómo está organizado el proyecto              │
+│ 🖼️ assets/README_IMAGES.txt → Guía de imágenes necesarias                 │
+│ 📝 index_WITH_EVENTS_EXAMPLE.html → Ejemplo con eventos activados          │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 LOS 3 CAMBIOS MÁS IMPORTANTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1️⃣  EDITA: script.js (líneas 11-26)
+    Cambia tu nombre, mensaje de bienvenida y TODOS los links de redes sociales
+
+    Busca esto:
+    streamerName: "Ale",
+    socialLinks: {
+        kick: "https://kick.com/tu-usuario",     ← CAMBIAR
+        tiktok: "https://tiktok.com/@tu-usuario", ← CAMBIAR
+        youtube: "https://youtube.com/@tu-canal"  ← CAMBIAR
+    }
+
+2️⃣  AGREGA: assets/profile.jpg
+    Tu foto de perfil (tamaño: 180x180px o mayor)
+
+    Si no tienes una foto todavía:
+    - Usa una placeholder: https://picsum.photos/180/180
+    - O descarga una temporal de internet
+
+3️⃣  CONFIGURA: script.js (líneas 57-88)
+    Agrega tus eventos o deja el array vacío
+
+    Si tienes eventos:
+    const EVENTS = [
+        {
+            title: "Mi Evento",
+            date: "2025-01-20",  ← Fecha futura
+            ...
+        }
+    ];
+
+    Si NO tienes eventos todavía:
+    const EVENTS = [];  ← Se mostrará "No hay eventos"
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 PREGUNTAS FRECUENTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ ¿Necesito saber programar?
+   ✅ NO. Solo cambia los textos indicados en script.js
+
+❓ ¿Cómo pruebo el sitio?
+   ✅ Haz doble clic en index.html (se abrirá en tu navegador)
+
+❓ ¿Cómo cambio los colores?
+   ✅ Edita styles.css (líneas 10-14), cambia los códigos de color
+
+❓ ¿Dónde pongo mis imágenes?
+   ✅ En la carpeta "assets/" con los nombres: profile.jpg, event1.jpg, etc.
+
+❓ ¿Es gratis publicar el sitio?
+   ✅ SÍ. GitHub Pages, Netlify y Vercel son 100% gratuitos
+
+❓ ¿Los eventos se actualizan solos?
+   ✅ SÍ. Los eventos pasados se ocultan automáticamente
+
+❓ No tengo Discord/Instagram, ¿los dejo?
+   ✅ Están comentados por defecto. Si quieres usarlos, descoméntalos en index.html
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎨 PERSONALIZACIÓN RÁPIDA DE COLORES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Abre: styles.css (líneas 10-14)
+
+ACTUAL (Rosa):
+--color-primary: #ff69b4;
+--color-primary-light: #ffb3d9;
+--color-primary-dark: #ff1493;
+
+OTROS COLORES POPULARES:
+
+Morado:
+--color-primary: #9b59b6;
+--color-primary-light: #bb8fce;
+--color-primary-dark: #6c3483;
+
+Azul:
+--color-primary: #3498db;
+--color-primary-light: #85c1e9;
+--color-primary-dark: #1a5490;
+
+Verde:
+--color-primary: #1abc9c;
+--color-primary-light: #76d7c4;
+--color-primary-dark: #117a65;
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📤 PUBLICAR TU SITIO (GRATIS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+OPCIÓN 1 - GITHUB PAGES (Recomendado):
+1. Crea cuenta en github.com
+2. Crea un nuevo repositorio
+3. Sube todos los archivos
+4. Settings → Pages → Activa Pages
+5. ¡Tu sitio estará en: tu-usuario.github.io/nombre-repo!
+
+OPCIÓN 2 - NETLIFY (Más fácil):
+1. Ve a netlify.com
+2. Arrastra la carpeta completa del proyecto
+3. ¡Listo en 30 segundos!
+
+OPCIÓN 3 - VERCEL (Moderno):
+1. Ve a vercel.com
+2. Conecta GitHub o arrastra carpeta
+3. ¡Publicado!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ CHECKLIST ANTES DE PUBLICAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[ ] Cambié mi nombre en script.js
+[ ] Actualicé TODOS los links de redes sociales
+[ ] Coloqué mi foto de perfil (assets/profile.jpg)
+[ ] Configuré mis eventos (o dejé el array vacío)
+[ ] Actualicé mi horario de streams
+[ ] Cambié el texto "Sobre Mí"
+[ ] Probé el sitio en el navegador
+[ ] Verifiqué que se ve bien en móvil (F12 → modo responsive)
+[ ] Todos los enlaces funcionan correctamente
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🆘 ¿NECESITAS AYUDA?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Lee QUICK_START.md (responde el 90% de las dudas)
+2. Revisa CONFIG_GUIDE.md (configuración detallada)
+3. Consulta README.md (documentación completa)
+4. Abre la consola del navegador (F12) para ver errores
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎉 ¡LISTO PARA EMPEZAR!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Tu próximo paso:
+
+    👉 Abre: QUICK_START.md
+
+Sigue la guía de 5 minutos y tendrás tu sitio listo para publicar.
+
+¡Éxito con tu nuevo sitio web! 💜🎮✨
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Creado con 💜 para streamers increíbles
+Versión 1.0.0 - Diciembre 2024
+
+Si te gusta este proyecto, compártelo con otros streamers 🚀
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

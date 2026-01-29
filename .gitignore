@@ -1,0 +1,63 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+
+# Node modules (si decides agregar npm en el futuro)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Archivos de compilación/build (si decides usar preprocesadores)
+dist/
+build/
+*.min.css
+*.min.js
+
+# Archivos de respaldo
+*.bak
+*.backup
+*_backup.*
+
+# Archivos de configuración personal (no subir)
+.env
+.env.local
+config.local.js
+
+# Carpeta de imágenes grandes (opcional - descomentar si no quieres subir imágenes)
+# assets/*.jpg
+# assets/*.png
+# assets/*.gif
+# assets/*.webp
+
+# Archivos de testing
+coverage/
+.nyc_output/
+
+# Archivos de sistema
+.Spotlight-V100
+.Trashes
+
+# Windows
+ehthumbs.db
+ehthumbs_vista.db
+
+# Otros
+*.cache
+.docs
+./docs
